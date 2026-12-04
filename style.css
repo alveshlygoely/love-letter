@@ -1,3 +1,4 @@
+
 /* =========================================
    1. COLOR & TYPOGRAPHY
 ========================================= */
@@ -13,6 +14,7 @@
 
   --script: "Pinyon Script", cursive;
   --serif: "Cormorant Garamond", serif;
+  --title-font: "Playfair Display", serif;
   --sans: "Poppins", sans-serif;
 }
 
@@ -41,12 +43,10 @@ body {
 section {
   min-height: 100vh;
   min-height: 100dvh;
-
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
   gap: 24px;
   padding: 48px 20px;
 }
@@ -76,17 +76,13 @@ section {
   position: relative;
   width: min(86vw, 380px);
   aspect-ratio: 4 / 3;
-
   margin-top: 120px;
   padding: 0;
-
   border: 0;
   border-radius: 6px;
-
   background: var(--maroon-dark);
   cursor: pointer;
   perspective: 900px;
-
   filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.35));
 }
 
@@ -95,27 +91,21 @@ section {
   left: 6%;
   top: 8%;
   z-index: 1;
-
   width: 88%;
   height: 92%;
-
   padding: 18px 16px;
   border-radius: 4px;
-
   background: var(--cream);
   color: var(--ink);
   text-align: center;
-
   transition: transform 0.9s cubic-bezier(0.22, 0.8, 0.3, 1) 0.4s;
 }
 
 .paper-title {
   display: block;
-
   font-family: var(--script);
   font-size: 2rem;
   line-height: 1.1;
-
   color: var(--maroon);
 }
 
@@ -129,11 +119,8 @@ section {
   position: absolute;
   inset: 0;
   z-index: 2;
-
   border-radius: 6px;
-
   background: linear-gradient(160deg, var(--maroon-light), var(--maroon-dark));
-
   clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
 }
 
@@ -142,19 +129,12 @@ section {
   left: 0;
   top: 0;
   z-index: 3;
-
   width: 100%;
   height: 55%;
-
   background: var(--maroon-light);
-
   clip-path: polygon(0 0, 100% 0, 50% 100%);
-
   transform-origin: top center;
-
-  transition:
-    transform 0.6s ease,
-    z-index 0s 0.3s;
+  transition: transform 0.6s ease, z-index 0s 0.3s;
 }
 
 .seal {
@@ -162,29 +142,19 @@ section {
   left: 50%;
   top: 55%;
   z-index: 4;
-
   display: grid;
   place-items: center;
-
   width: 64px;
   height: 64px;
-
   border-radius: 50%;
-
   background: radial-gradient(circle at 35% 30%, #d4202c, #7a0910 70%);
-
   box-shadow:
     0 4px 10px rgba(0, 0, 0, 0.45),
     inset 0 0 0 4px rgba(255, 255, 255, 0.08);
-
   color: #ffdddd;
   font-size: 1.6rem;
-
   transform: translate(-50%, -50%);
-
-  transition:
-    opacity 0.3s,
-    transform 0.3s;
+  transition: opacity 0.3s, transform 0.3s;
 }
 
 .envelope.open .flap {
@@ -204,9 +174,7 @@ section {
 .scroll-cue {
   margin: 0;
   font-size: 0.9rem;
-
   opacity: 0;
-
   transition: opacity 0.6s 1.2s;
 }
 
@@ -220,16 +188,12 @@ section {
 
 #chat {
   position: relative;
-
   min-height: 100vh;
   min-height: 100dvh;
-
   display: flex;
   justify-content: flex-start;
   align-items: center;
-
   padding: 55px 16px;
-
   background: radial-gradient(ellipse at center, #fbf8f0 0%, #f2eee3 100%);
 }
 
@@ -240,20 +204,14 @@ section {
 .letter {
   position: relative;
   isolation: isolate;
-
   width: min(100%, 560px);
   height: auto;
   min-height: 1000px;
-
   padding: 45px 38px 55px;
-
   overflow: hidden;
-
   background: var(--cream);
   color: var(--ink);
-
   border: 1px solid rgba(152, 14, 24, 0.08);
-
   box-shadow:
     0 15px 45px rgba(80, 40, 30, 0.09),
     0 3px 10px rgba(80, 40, 30, 0.04);
@@ -265,58 +223,53 @@ section {
 
 .ribbon {
   position: relative;
-
   width: min(100%, 420px);
-
   margin: 0 auto 12px;
-
   height: auto;
 }
 
 .ribbon svg {
   display: block;
-
   width: 100%;
   height: auto;
-
   overflow: visible;
 }
 
 /* =========================================
-   7. LETTER TITLE
+   7. LETTER TITLE - FIXED
 ========================================= */
 
 .letter-header {
   position: relative;
   z-index: 2;
-
   margin: 0 0 45px;
-
   text-align: center;
 }
 
+/* My Dearest */
+
 .letter-header h1 {
   margin: 0;
-
   color: var(--maroon);
-
-  font-family: var(--script);
-  font-size: clamp(2.6rem, 8vw, 3.3rem);
-  font-weight: 400;
-
-  line-height: 1.2;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 6vw, 2.5rem);
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.025em;
+  line-height: 1.3;
 }
 
+/* Lea */
+
 .letter-header h2 {
-  margin: 2px 0 0;
-
+  margin: 5px 0 0;
   color: var(--maroon);
-
-  font-family: var(--script);
-  font-size: clamp(2.4rem, 7vw, 3rem);
-  font-weight: 400;
-
-  line-height: 1.25;
+  font-family: var(--title-font);
+  font-size: clamp(2.8rem, 8vw, 3.6rem);
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
 }
 
 /* =========================================
@@ -326,29 +279,22 @@ section {
 .heart-decorations {
   position: absolute;
   inset: 0;
-
   z-index: 0;
-
   pointer-events: none;
   overflow: hidden;
-
   color: var(--maroon);
 }
 
 .heart {
   position: absolute;
   display: block;
-
   line-height: 1;
   user-select: none;
 }
 
-/* Small hearts */
-
 .h1 {
   top: 17%;
   left: 4%;
-
   font-size: 30px;
   transform: rotate(-18deg);
 }
@@ -356,17 +302,13 @@ section {
 .h2 {
   top: 17%;
   right: 4%;
-
   font-size: 30px;
   transform: rotate(18deg);
 }
 
-/* Medium hearts */
-
 .h3 {
   top: 30%;
   left: 5%;
-
   font-size: 43px;
   transform: rotate(-13deg);
 }
@@ -374,17 +316,13 @@ section {
 .h4 {
   top: 30%;
   right: 5%;
-
   font-size: 43px;
   transform: rotate(13deg);
 }
 
-/* Larger hearts */
-
 .h5 {
   top: 47%;
   left: 2%;
-
   font-size: 58px;
   transform: rotate(-16deg);
 }
@@ -392,7 +330,6 @@ section {
 .h6 {
   top: 47%;
   right: 2%;
-
   font-size: 58px;
   transform: rotate(16deg);
 }
@@ -400,7 +337,6 @@ section {
 .h7 {
   top: 65%;
   left: 1%;
-
   font-size: 72px;
   transform: rotate(-18deg);
 }
@@ -408,17 +344,13 @@ section {
 .h8 {
   top: 65%;
   right: 1%;
-
   font-size: 72px;
   transform: rotate(18deg);
 }
 
-/* Bottom hearts */
-
 .h9 {
   bottom: 1%;
   left: 7%;
-
   font-size: 90px;
   transform: rotate(-15deg);
 }
@@ -426,7 +358,6 @@ section {
 .h10 {
   bottom: 1%;
   right: 7%;
-
   font-size: 90px;
   transform: rotate(15deg);
 }
@@ -438,33 +369,23 @@ section {
 .letter-content {
   position: relative;
   z-index: 1;
-
   width: 100%;
   height: auto;
-
   padding: 0 28px;
-
   overflow: visible;
 }
 
 .letter-paragraph {
   position: relative;
   z-index: 1;
-
   margin: 0 0 27px;
-
   color: var(--ink);
-
   font-family: var(--serif);
   font-size: clamp(16px, 3.6vw, 19px);
-
   font-weight: 500;
   font-style: italic;
-
   line-height: 1.7;
-
   text-align: center;
-
   overflow-wrap: anywhere;
   word-break: normal;
 }
@@ -473,16 +394,12 @@ section {
 
 .letter-opening {
   margin: 0 0 32px;
-
   color: var(--maroon);
-
-  font-family: var(--script);
-  font-size: clamp(1.8rem, 6vw, 2.2rem);
-
-  font-weight: 400;
-  font-style: normal;
-
-  line-height: 1.3;
+  font-family: var(--serif);
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
   text-align: center;
 }
 
@@ -491,12 +408,9 @@ section {
 .letter-ending {
   margin-top: 35px;
   margin-bottom: 25px;
-
   color: var(--maroon);
-
   font-family: var(--serif);
   font-weight: 600;
-
   text-align: center;
 }
 
@@ -507,14 +421,10 @@ section {
 .letter-signature {
   position: relative;
   z-index: 2;
-
   margin-top: 55px;
-
   color: var(--maroon);
-
   font-family: var(--script);
   font-size: 1.9rem;
-
   line-height: 1.35;
   text-align: center;
 }
@@ -525,20 +435,15 @@ section {
 
 .letter-signature span {
   display: block;
-
   margin-top: 5px;
-
   font-size: 2rem;
 }
 
 .bottom-decoration {
   position: relative;
   z-index: 2;
-
   margin-top: 25px;
-
   color: var(--maroon);
-
   font-size: 2.5rem;
   text-align: center;
 }
@@ -550,27 +455,21 @@ section {
 #penutup {
   background: var(--maroon);
   color: var(--cream);
-
   text-align: center;
 }
 
 .closing {
   margin: 0;
-
   color: var(--cream);
-
   font-family: var(--script);
   font-size: clamp(2.6rem, 10vw, 4rem);
-
   font-weight: 400;
   line-height: 1.1;
 }
 
 .closing-sub {
   max-width: 30ch;
-
   margin: 0;
-
   color: rgba(255, 255, 255, 0.8);
 }
 
@@ -608,7 +507,6 @@ section {
 
   .letter {
     min-height: 900px;
-
     padding: 32px 17px 40px;
   }
 
@@ -622,11 +520,11 @@ section {
   }
 
   .letter-header h1 {
-    font-size: 2.7rem;
+    font-size: 2rem;
   }
 
   .letter-header h2 {
-    font-size: 2.5rem;
+    font-size: 2.8rem;
   }
 
   .letter-content {
@@ -636,12 +534,11 @@ section {
   .letter-paragraph {
     font-size: 17px;
     line-height: 1.65;
-
     margin-bottom: 24px;
   }
 
   .letter-opening {
-    font-size: 1.9rem;
+    font-size: 1.35rem;
   }
 
   .letter-signature {
@@ -693,11 +590,15 @@ section {
   }
 
   .letter-header h1 {
-    font-size: 2.4rem;
+    font-size: 1.8rem;
   }
 
   .letter-header h2 {
-    font-size: 2.3rem;
+    font-size: 2.5rem;
+  }
+
+  .letter-opening {
+    font-size: 1.25rem;
   }
 
   .seal {
@@ -727,27 +628,23 @@ section {
   }
 }
 
-/* MUSIC BUTTON */
+/* =========================================
+   16. MUSIC BUTTON
+========================================= */
 
 .music-toggle {
   position: fixed;
   right: 18px;
   bottom: 18px;
   z-index: 100;
-
   padding: 11px 18px;
-
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 30px;
-
   background: var(--maroon);
   color: var(--cream);
-
   font-family: var(--sans);
   font-size: 12px;
-
   box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
-
   cursor: pointer;
   transition: 0.25s ease;
 }
